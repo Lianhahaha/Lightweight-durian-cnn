@@ -14,7 +14,7 @@ A browser demo of a lightweight convolutional neural network (CNN) that suggests
 - In Chrome on one mid-range Android phone, the model took about 52 ms per photo.
 
 ## Limitations
-- All durian photos come from one dataset collected in Vietnam. The model has not been tested on Philippine orchards or confirmed by experts.
+- The model was trained on one dataset collected in Vietnam. On durian photos from other farms (a Malaysian collection and a second Vietnamese collection) the same kind of model scored only about 36 to 47 percent macro-F1. It has not been tested on Philippine orchards or confirmed by experts.
 - It knows only these six conditions and gives one label per photo.
 - Some photos of other plants are still accepted.
 
