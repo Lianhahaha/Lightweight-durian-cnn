@@ -21,6 +21,6 @@ window.check=async im=>{await window.ready;const d=draw(im),x=new Float32Array(1
  $('c').style.display='block';$('s').textContent='';let h=ok?`<h2>${r[0][1]}</h2>`:`<h2 class="n">Not sure</h2><p>This photo does not resemble the durian leaves the model learned from. It may be another plant or a poor photo.</p>`;
  if(ok&&r[1][0]>=.2)h+=`<p>Also possible: <b>${r[1][1]}</b>. Please ask an expert.</p>`;if(ok&&r[0][1]=='Blight')h+='<p>Blight is the class the model gets wrong most often. Please ask an expert.</p>';
  if(ok)h+='<p style="font-size:15px;margin:10px 0 4px">Model scores (how strongly the model leans, not the chance it is right):</p>'+r.slice(0,3).map(q=>`<div class="row"><span>${q[1]}</span><div class="t"><div class="f" style="width:${q[0]*100}%"></div></div><span>${Math.round(q[0]*100)}%</span></div>`).join('');
- $('r').innerHTML=h+`<p>Model time on this device: ${ms.toFixed(0)} ms</p>`;return{pred:p.indexOf(Math.max(...p)),ok,ms}};
+ $('r').innerHTML=h+`<p>Model time on this device: ${ms.toFixed(0)} ms</p><p style="font-size:14px;color:#4d5c53">Model: MobileNetV3-Small (demo version)</p>`;return{pred:p.indexOf(Math.max(...p)),ok,ms}};
 for(const i of['cam','pic'])$(i).onchange=async e=>{const f=e.target.files[0];if(!f)return;$('s').textContent='Checking…';$('r').innerHTML='';try{await check(await createImageBitmap(f))}catch(x){$('s').textContent='Could not read this photo. Try a JPG or a new photo.'}e.target.value=''};
 </script></body></html>
