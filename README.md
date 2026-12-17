@@ -11,7 +11,7 @@ A browser demo of a lightweight convolutional neural network (CNN) that suggests
 ## What we measured
 - On held-out test photos (the version picked by validation score only), accuracy was 91% on the main Vietnamese dataset, 94% on the second Vietnamese dataset (DurianLDD) and 71% on Malaysian photos. Held-out photos come from the same collections as the training photos.
 - The "Not sure" check rejected 146 of 261 bean leaf photos (56%), and about 5% of real durian test photos.
-- An earlier version of this demo, with the same model size, took about 52 ms per photo in Chrome on one mid-range Android phone.
+- In Chrome on one mid-range Android phone, the current version took about 160 ms per photo (median of 40) and gave the same answers as the desktop version on all 40; an earlier version of the same size measured about 52 ms in an earlier session.
 
 ## Limitations
 - It has not been tested on Philippine orchards or confirmed by experts. Models trained on one collection scored much lower on photos from another, so a new place is likely to need its own training photos.
