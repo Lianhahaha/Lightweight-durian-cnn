@@ -22,6 +22,6 @@ A browser demo of a lightweight convolutional neural network (CNN) that suggests
 Serve the folder with any static web server, for example `python3 -m http.server 8080`, then open `http://localhost:8080`.
 
 ## Credits
-- Datasets (all CC BY 4.0): T. N. Thanh, L. X. Nguyen, T. Cap, and T. Le, "A durian leaf image dataset of common diseases in Vietnam for agricultural diagnosis," Mendeley Data, V5, doi:10.17632/pxzvksbwnj.5 (CC BY 4.0). D. T. Nong, "Durian Leaf Disease Dataset" (DurianLDD), Kaggle, 2025. D. S. Lin, "Durian disease field dataset from Peninsular Malaysia," Zenodo, 2026, doi:10.5281/zenodo.22177133. The model and `train_features_f16.bin` are derived from them.
+- Datasets (all CC BY 4.0): T. N. Thanh, L. X. Nguyen, T. Cap, and T. Le, "A durian leaf image dataset of common diseases in Vietnam for agricultural diagnosis," Mendeley Data, V5, doi:10.17632/pxzvksbwnj.5 (CC BY 4.0). D. T. Nong, "Durian Leaf Disease Dataset" (DurianLDD), Kaggle, 2025. D. S. Lin, "Durian disease field dataset from Peninsular Malaysia," Zenodo, 2026, doi:10.5281/zenodo.22177133. The model and `the features file` are derived from them.
 - Bean leaf photos used only for testing: Makerere AI Lab, iBean dataset (MIT).
 - Runtime: ONNX Runtime Web 1.31.1, Copyright (c) Microsoft Corporation (MIT). See `THIRD_PARTY_NOTICES.md`.
