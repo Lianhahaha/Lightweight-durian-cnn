@@ -1,1 +1,1 @@
-{"classes": ["Algal", "Blight", "Colletotrichum", "Healthy", "Phomopsis", "Rhizoctonia"], "threshold": 0.494830846786499, "n": 1853, "dim": 1024, "seed": "11"}
+{"classes": ["Algal", "Blight", "Colletotrichum", "Healthy", "Phomopsis", "Rhizoctonia"], "threshold": 0.49940571188926697, "n": 4652, "dim": 1024, "seed": "33", "model": "MobileNetV3-Small, trained on three collections with degradation augmentation"}
