@@ -5,13 +5,14 @@ A browser demo of a lightweight convolutional neural network (CNN) that suggests
 **This is a research demo, not a diagnostic tool.** It can be wrong, and an expert should confirm any result.
 
 ## How it works
-- The model is MobileNetV3-Small, pretrained on ImageNet and fine-tuned on durian leaf photos from three public collections (two from Vietnam, one from Malaysia), with blur, noise and compression added during training. It runs inside the browser with ONNX Runtime Web, so photos are not uploaded.
+- The model is MobileNetV3-Large, pretrained on ImageNet and fine-tuned on durian leaf photos from three public collections (two from Vietnam, one from Malaysia). Training adds random zoom and cropping, tilt, color changes, blur, noise and compression, so photos taken by hand on a phone are handled better. It runs inside the browser with ONNX Runtime Web, so photos are not uploaded.
 - When a photo does not resemble the training photos, the page answers "Not sure" instead of giving a label.
 
 ## What we measured
-- On held-out test photos (the version picked by validation score only), accuracy was 91% on the main Vietnamese dataset, 94% on the second Vietnamese dataset (DurianLDD) and 71% on Malaysian photos. Held-out photos come from the same collections as the training photos.
-- The "Not sure" check rejected 146 of 261 bean leaf photos (56%), and about 5% of real durian test photos.
-- In Chrome on one mid-range Android phone, the current version took about 160 ms per photo (median of 40) and gave the same answers as the desktop version on all 40; an earlier version of the same size measured about 52 ms in an earlier session.
+- A model trained with the same recipe but without a set of test photos was right on 92% of held-out photos from the main Vietnamese dataset, 98% from the second Vietnamese dataset (DurianLDD) and 71% from Malaysian photos (371, 502 and 120 photos). The published demo was then trained on all photos, so it cannot be scored on those; its validation accuracy was 95%. Held-out photos come from the same collections as the training photos.
+- With the photos zoomed in, tilted or darkened to imitate phone photos, the same test model stayed at 90 to 94%. The previous demo model fell to 79% when zoomed in to half the photo.
+- The "Not sure" check wrongly flags about 8% of durian photos and rejected 55% of 261 bean leaf photos (the previous demo rejected 56%). When it says "Not sure", the page still shows its best guess.
+- The phone timing measured for the earlier MobileNetV3-Small version (about 160 ms per photo in Chrome on one mid-range Android phone) does not apply to this larger model; this version has not been timed on a phone yet. The first visit downloads about 35 MB.
 
 ## Limitations
 - It has not been tested on Philippine orchards or confirmed by experts. Models trained on one collection scored much lower on photos from another, so a new place is likely to need its own training photos.
